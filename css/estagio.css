@@ -17,7 +17,7 @@
 
 
 .txt-pequeno h2 {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Playfair Display;
     color: #1D3557;
     font-size: 55px;
     padding: 0;
@@ -27,7 +27,7 @@
 
 
 .txt-pequeno h3 {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Playfair Display;;
     color: #1D3557;
     font-size: 25px;
     padding: 0;
@@ -37,7 +37,7 @@
 
 
 .txt-pequeno p {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Playfair Display;;
     color: #3E2A26;
     font-size: 25px;
     padding: 0;
@@ -130,7 +130,7 @@
 
 
 body {
-    font-family: sans-serif;
+    font-family: 'Playfair Display', serif;
     background-color: #F5EBDD;
     color: #6D1F2A;
     display: flex;
