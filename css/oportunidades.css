@@ -22,7 +22,7 @@ background-color: #F4E7D8;
 
 .texto-op h1 {
     color: #1D3557;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Playfair Display;
     font-size: 55px;
 }
 
@@ -30,8 +30,8 @@ background-color: #F4E7D8;
 
 
 .texto-op h2 {
-    color: #3E2A26;
-    font-family: Arial, Helvetica, sans-serif;
+    color: #1D3557;
+    font-family: 'Playfair Display', serif;
     font-size: 20px;
     margin-top: 0px;
     margin-bottom: 20px;
