@@ -1,0 +1,163 @@
+main {
+  margin: 60px;
+  padding: 20px;
+}
+
+.dicas-de-estudo {
+  border-radius: 16px;
+  padding: 22px;
+  margin-bottom: 10px;
+}
+
+.dicas-de-estudo h4 {
+  color: #7B2C26;
+  font-family: 'Playfair Display';
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dicas-de-estudo p {
+  color: #333A42;
+  font-size: 20px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#organizacao {
+  background-color: #F4C7BC;
+  color: #C93B2B;
+}
+
+#produtividade {
+  background-color: #ECD3B8;
+  color: #9A5523;
+}
+
+#explore {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+
+}
+
+.titulo-explore {
+  width: 100%;
+  font-family: 'Playfair Display';
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #1C3554;
+  margin: 30px;
+}
+
+.card {
+  width: 49%;
+  margin-bottom: 16px;
+  padding: 24px;
+  border-radius: 16px;
+  box-sizing: border-box;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(28, 53, 84, 0.08);
+  cursor: pointer;
+}
+
+
+.icone-card {
+  display: block;
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+
+.card a {
+  display: block;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1A1A1A;
+  margin-bottom: 6px;
+}
+
+
+.card p {
+  margin: 0;
+  font-size: 14px;
+  color: #555555;
+}
+
+
+#botao-metodos,
+#botao-materiais {
+  background-color: #E7D5BE;
+}
+
+
+#botao-vestibulares,
+#botao-organizacao {
+  background-color: #82343e;
+}
+
+
+.icone-card {
+  display: block;
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+
+#explore article a {
+  color: #1F262E;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: 'Playfair Display';
+}
+
+
+#explore article p {
+  color: #1F262E;
+  font-size: 16px;
+}
+
+
+#dica-para-hoje {
+  background-color: #EFE5D8;
+  border-radius: 16px;
+  padding: 22px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+
+#dica-para-hoje h4 {
+  color: #7B2C26;
+  font-size: 18px;
+  font-family: 'Playfair Display';
+  font-weight: 700px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+#dica-para-hoje p {
+  color: #333A42;
+  font-size: 16px;
+}
