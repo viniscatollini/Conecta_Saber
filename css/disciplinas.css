@@ -1,0 +1,150 @@
+.introducao {
+    text-align: center;
+    padding: 65px 20px 45px;
+}
+
+.subtitulo {
+    color: #B08D57;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.introducao h1 {
+    font-family: 'Poppins';
+    color: #6D1F2A;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.introducao p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.linha {
+    width: 55px;
+    height: 3px;
+    background: #B08D57;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+
+.disciplinas {
+    max-width: 1150px;
+    margin: 10px  75px;
+    padding: 0 25px;
+    display: grid;
+    gap: 30px;
+}
+
+.card {
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px #3E2A2615;
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 15px 30px #3E2A2620;
+}
+
+.imagem {
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.imagem span {
+    font-size: 75px;
+    transition: 0.3s;
+}
+
+.imagem small {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.imagem-sociologia {
+    background: linear-gradient(135deg, #6D1F2A, #A75D61);
+}
+
+.imagem-geografia {
+    background: linear-gradient(135deg, #6D1F2A, #A75D61);
+}
+
+.sociologia {
+    background: #F4E7D8;
+    border-bottom: 5px solid #6D1F2A;
+}
+
+.geografia {
+    background: #E7EDF5;
+    border-bottom: 5px solid #6D1F2A;
+}
+
+.conteudo {
+    padding: 28px;
+}
+
+.numero {
+    color: #B08D57;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.conteudo h2 {
+    font-family: 'Merriweather';
+    font-size: 26px;
+    margin: 13px 0;
+}
+
+.sociologia h2 {
+    color: #6D1F2A;
+}
+
+.geografia h2 {
+    color: #6D1F2A;
+}
+
+.conteudo p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-sociologia {
+    background: #6D1F2A;
+}
+
+.botao-geografia {
+    background: #6D1F2A;
+}
+
+.botao-sociologia:hover {
+    background: #B08D57;
+    transform: translateX(5px);
+}
+
+.botao-geografia:hover {
+    background: #6A4C93;
+    transform: translateX(5px);
+}
