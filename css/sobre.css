@@ -1,50 +1,36 @@
-h2 {
-    margin-top: 50px;
-    margin-left: 26px;
-    font-size: 36px;
+h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
 }
 
-.galeria {
+.banner {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 35px;
+    background-color: #E8D8C3;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+#galeria-sobre {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
     flex-direction: row;
-    gap: 20px;
-    padding: 26px;
-    flex-wrap: wrap;
 }
 
-.card {
-    background-color: #F5EBDD;
+.sobre-txt {
+    width: 30%;
+}
+
+.imagem-aula {
+    height: 225px;
     border-radius: 10px;
-}
-
-.foto-equipe img {
-    width: 350px;
-    border-radius: 10px 10px 0 0;
-}
-
-.nome-desc {
-    padding: 16px;
-    color: #F5EBDD;
-    background: linear-gradient(45deg, #8C2F39, #d7563f);
-    border-radius: 0 0 10px 10px;
-}
-
-.nome-desc h3 {
-    font-size: 24px;
-    font-weight: bolder;
-    margin-bottom: 6px;
-}
-
-.card-sobre {
-    margin: 26px;
-    background: linear-gradient(45deg, #8C2F39, #d7563f);
-    padding: 10px;
-    border-radius: 10px;
-}
-
-.sobre-texto {
-    padding: 10px;
-    font-size: 20px;
-    color: #F5EBDD
+    margin-left: 30px;
+    width: 30%;
+    object-fit: cover;
 }
