@@ -10,8 +10,7 @@ main {
 }
 
 .dicas-de-estudo h4 {
-  color: #7B2C26;
-  font-family: 'Playfair Display';
+  color: #3E2A26;
   font-size: 50px;
   font-weight: 700;
   margin-bottom: 8px;
@@ -51,7 +50,7 @@ main {
   width: 100%;
   font-family: 'Playfair Display';
   margin-bottom: 16px;
-  font-size: 20px;
+  font-size: 27px;
   font-weight: bold;
   color: #1C3554;
   margin: 30px;
@@ -138,7 +137,6 @@ main {
 
 #dica-para-hoje {
   background-color: #EFE5D8;
-  border-radius: 16px;
   padding: 22px;
   margin-top: 30px;
   margin-bottom: 30px;
