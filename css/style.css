@@ -7,38 +7,33 @@
 body {
     background-color: white;
     color: #3E2A26;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'DM Sans';
     line-height: 1.6;
 }
 
 h1, h2, h3 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Playfair Display';
     line-height: 1.25;
 }
 
 a {
     text-decoration: none;
-    color: none;
+    transition: 0.3s ease;
 }
 
 img {
-    display: block;
     max-width: 100%;
 }
 
-a {
-    transition: 0.3s ease;
-}
 
 
 .banner {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 60px 7%;
+    padding: 60px 50px;
     gap: 50px;
     background: #F5EBDD;
-    
 }
 
 .banner-texto {
@@ -71,8 +66,10 @@ a {
 }
 
 .botao-principal {
-    display: block;
-    width: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 180px;
     background-color: #6D1F2A;
     color: white;
     padding: 13px 15px;
@@ -146,7 +143,7 @@ a {
 }
 
 .card-disciplina:hover {
-    transform: translateY(-6px) scale(1.01);
+    transform: translateY(-6px);
     box-shadow: 0 12px 25px #00000025;
 }
 
@@ -203,14 +200,7 @@ a {
     width: 45%;
 }
 
-.sobre-texto span,
-.carreiras-texto span,
-.quiz-conteudo > span {
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    color: #8C2F39;
-}
+
 
 .sobre-texto h2 {
     margin: 15px 0 25px;
@@ -223,7 +213,9 @@ a {
 }
 
 .botao-secundario {
-    display: block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: 230px;
     margin-top: 15px;
     padding: 12px 15px;
@@ -257,8 +249,12 @@ a {
     transition: 0.3s ease;
 }
 
+.card-destaque:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px #00000025;
+}
+
 .icone-destaque {
-    display: block;
     font-size: 32px;
     margin-bottom: 15px;
 }
@@ -281,7 +277,7 @@ a {
 }
 
 .card-destaque a:hover {
-    color: #8C2F39;
+    color: #d65b68;
 }
 
 #videos {
@@ -291,18 +287,18 @@ a {
 
 .videos-cards {
     display: flex;
-    gap: 30px;
+    gap: 50px;
     justify-content: center;
+    flex-wrap: wrap;
 }
 
 .card-video {
-    width: 30%;
-    min-width: 0;
+    width: 310px;
+    height: 350px;
 }
 
 .card-video video {
-    display: block;
-    width: 80%;
+    width: 300px;
     height: 200px;
     background-color: #1D3557;
     border-radius: 15px;

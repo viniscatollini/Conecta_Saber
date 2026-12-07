@@ -33,10 +33,10 @@
 
 .disciplinas {
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
     gap: 30px;
-    margin-bottom: 75px;
+    padding: 30px 50px;
 }
 
 .card {
@@ -72,22 +72,20 @@
     color: white;
 }
 
-.imagem-sociologia {
+.imagem-historia {
     background: linear-gradient(135deg, #6D1F2A, #A75D61);
+}
+
+.imagem-fisica {
+    background: linear-gradient(135deg, #371d7e, #698dd1);
+}
+
+.imagem-sociologia {
+    background: linear-gradient(135deg, #6d1f4f, #a75d97);
 }
 
 .imagem-geografia {
-    background: linear-gradient(135deg, #6D1F2A, #A75D61);
-}
-
-.sociologia {
-    background: #F4E7D8;
-    border-bottom: 5px solid #6D1F2A;
-}
-
-.geografia {
-    background: #E7EDF5;
-    border-bottom: 5px solid #6D1F2A;
+    background: linear-gradient(135deg, #1f6d3d, #5da767);
 }
 
 .conteudo {
@@ -107,13 +105,6 @@
     margin: 13px 0;
 }
 
-.sociologia h2 {
-    color: #6D1F2A;
-}
-
-.geografia h2 {
-    color: #6D1F2A;
-}
 
 .conteudo p {
     font-size: 14px;
@@ -132,20 +123,39 @@
     transition: 0.3s;
 }
 
-.botao-sociologia {
+.botao-historia {
     background: #6D1F2A;
 }
 
+.botao-fisica {
+    background: #371d7e;
+}
+
+.botao-sociologia {
+    background: #5d1f6d;
+}
+
+
 .botao-geografia {
-    background: #6D1F2A;
+    background: #1f6d32;
+}
+
+.botao-historia:hover {
+    background: #e7a7a7;
+    transform: translateX(5px);
+}
+
+.botao-fisica:hover {
+    background: #9cd8e0;
+    transform: translateX(5px);
 }
 
 .botao-sociologia:hover {
-    background: #B08D57;
+    background: #b783cf;
     transform: translateX(5px);
 }
 
 .botao-geografia:hover {
-    background: #6A4C93;
+    background: #91d49a;
     transform: translateX(5px);
 }
