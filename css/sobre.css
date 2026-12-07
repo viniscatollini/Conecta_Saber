@@ -34,3 +34,31 @@ h2 {
     width: 30%;
     object-fit: cover;
 }
+
+.title-equipe {
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.galeria-equipe {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 200px); /* usei pra colocar o espaçamento que queria entre os cards. sei explicar como usar. */
+    justify-content: center;
+    column-gap: 145px;
+    row-gap: 25px;
+    margin-bottom: 50px;
+}
+
+.card img {
+    width: 200px;
+    border-bottom: 8px solid #6D1F2A;
+    border-radius: 0 0 5px 5px;
+}
+
+.card h1 {
+    font-size: 20px;
+    width: 200px;
+}
