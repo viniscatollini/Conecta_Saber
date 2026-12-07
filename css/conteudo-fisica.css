@@ -1,0 +1,426 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    color: #26364D;
+    font-family: 'DM Sans';
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display';
+    line-height: 1.25;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+
+.fisica-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 50px;
+    gap: 50px;
+    background: #DCEBF5;
+}
+
+.fisica-banner-texto {
+    width: 55%;
+    min-width: 250px;
+}
+
+.fisica-texto-superior {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #5D4C91;
+}
+
+.fisica-banner-texto h2 {
+    font-size: 43px;
+    color: #1D3557;
+    margin: 20px 0;
+}
+
+.fisica-banner-texto p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+
+.fisica-banner-destaque {
+    width: 55%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fisica-banner-destaque img {
+    width: 80%;
+    max-width: 550px;
+    object-fit: cover;
+}
+
+.fisica-banner-texto a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 180px;
+    background-color: #1D3557;
+    color: white;
+    padding: 15px 15px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+}
+
+.fisica-banner-texto a:hover {
+    background-color: #5D4C91;
+    transform: translateY(-3px);
+}
+
+
+.fisica-introducao {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 85px 50px;
+    background-color: white;
+}
+
+.fisica-introducao-texto {
+    width: 45%;
+}
+
+.fisica-introducao-texto h2 {
+    margin: 15px 0 25px;
+    color: #1D3557;
+}
+
+.fisica-introducao-texto p {
+    margin-bottom: 17px;
+    font-size: 15px;
+}
+
+.fisica-introducao-imagem {
+    width: 45%;
+}
+
+.fisica-introducao-imagem img {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    height: 500px;
+}
+
+.fisica-introducao h2 {
+    font-size: 34px;
+    color: #1D3557;
+    margin-bottom: 20px;
+}
+
+.fisica-introducao p {
+    max-width: 750px;
+    margin: 15px auto;
+    font-size: 16px;
+}
+
+
+
+.fisica-titulo-cards {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.fisica-titulo-cards p {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #c1acff;
+}
+
+.fisica-titulo-cards h2 {
+    color: #8ebdff;
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.fisica-titulo-cards span {
+    font-size: 15px;
+    color: white;
+}
+
+
+
+.fisica-conteudos {
+    background-image: linear-gradient(#c4e9ff4b, #f7fcff3b), url('../assets/img/fisica-fundo.png');
+    background-size: cover;
+    background-position: center;
+    background-color: #F0F5FA;
+    padding: 70px 50px;
+}
+
+.fisica-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.fisica-card {
+    width: 45%;
+    min-width: 250px;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #C9D9EA;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.fisica-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px #00000025;
+}
+
+.fisica-card h3 {
+    color: #1D3557;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.fisica-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.fisica-resumo {
+    background-color: #DCEBF5;
+    border-radius: 10px;
+    padding: 15px;
+    color: #1D3557;
+    transition: 0.4s ease;
+}
+
+.fisica-resumo:hover {
+    background-color: #1D3557;
+    color: white;
+}
+
+
+.fisica-linha-tempo {
+    padding: 70px 50px;
+    background-color: white;
+}
+
+.fisica-titulo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.fisica-titulo p {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #5D4C91;
+}
+
+.fisica-titulo h2 {
+    color: #1D3557;
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.fisica-titulo span {
+    font-size: 15px;
+    color: #1D3557;
+}
+
+.fisica-datas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.fisica-data {
+    width: 180px;
+    padding: 25px;
+    text-align: center;
+    background-color: #ede5f7;
+    border-radius: 15px;
+    transition: 0.4s ease;
+}
+
+.fisica-data:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px #00000025;
+}
+
+.fisica-data h3 {
+    color: #1D3557;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.fisica-data p {
+    font-size: 14px;
+}
+
+
+
+.fisica-curiosidades {
+    background-image: linear-gradient(#DCEBF599, #DCEBF599), url('../assets/img/fisica-curiosidades-img.png');
+    background-size: cover;
+    background-position: center;
+    background-color: #DCEBF5;
+    padding: 70px 50px;
+}
+
+.fisica-curiosidades-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.fisica-curiosidade {
+    width: 30%;
+    min-width: 240px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 15px;
+    transition: 0.4s ease;
+}
+
+.fisica-curiosidade:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px #00000025;
+}
+
+.fisica-curiosidade h3 {
+    color: #1D3557;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.fisica-curiosidade p {
+    font-size: 15px;
+}
+
+
+
+.fisica-revisao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 80px 50px;
+    background-color: #eff8ff;
+}
+
+.revisao-texto {
+    width: 45%;
+    min-width: 280px;
+}
+
+.revisao-texto h2 {
+    font-size: 38px;
+    color: #1D3557;
+    margin: 20px 0;
+}
+
+.revisao-texto p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.fisica-botao {
+    width: 180px;
+    background-color: #1D3557;
+    color: white;
+    padding: 15px 15px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.fisica-botao:hover {
+    background-color: #5D4C91;
+    transform: translateY(-3px);
+}
+
+
+.revisao-desafio {
+    width: 45%;
+    min-width: 280px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    border: 2px solid #C9D9EA;
+    transition: 0.4s ease;
+}
+
+.revisao-desafio:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px #00000025;
+}
+
+.revisao-desafio h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.revisao-desafio p {
+    margin-bottom: 20px;
+}
+
+.revisao-dica {
+    background-color: #DCEBF5;
+    color: #1D3557;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.revisao-dica p {
+    margin-bottom: 0;
+}
+
+.revisao-resposta {
+    background-color: #1D3557;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+
+.revisao-resposta h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.revisao-resposta p {
+    color: #1D3557;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 0;
+    transition: 0.3s ease;
+}
+
+.revisao-resposta p:hover {
+    color: white;
+}
