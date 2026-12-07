@@ -44,6 +44,7 @@
     overflow: hidden;
     box-shadow: 0 8px 25px #3E2A2615;
     transition: 0.3s;
+    width: 1150px;
 }
 
 .card:hover {

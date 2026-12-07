@@ -25,15 +25,27 @@
     color: #3E2A26;
     font-size: 20px;
 }
-.button a {
-    display: inline-block;
-    background-color: #6D1F2A;
-    color: #FAF9F6;
-    padding: 15px;
-    border-radius: 30px;
-    margin-top: 20px;
-    text-decoration: none;
+.button a,
+.btn {
+  display: block;
+  width: 160px;
+  background-color: #6D1F2A;
+  color: white;
+  padding: 13px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
+
+.button a:hover,
+.btn:hover {
+  background-color: #8C2F39;
+  transform: translateY(-3px);
+}
+
 #inicio img {
     width: 50%;
     height: 400px;

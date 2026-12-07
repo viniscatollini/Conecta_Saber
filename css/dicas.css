@@ -10,23 +10,22 @@ main {
 }
 
 .dicas-de-estudo h4 {
-  color: #7B2C26;
-  font-family: 'Playfair Display';
+  color: #3E2A26;
+  color: #3E2A26;
   font-size: 50px;
   font-weight: 700;
   margin-bottom: 8px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  font-family: 'Playfair Display';
 }
 
 .dicas-de-estudo p {
-  color: #333A42;
+  color: #3E2A26;
   font-size: 20px;
   margin-bottom: 14px;
   display: flex;
-  flex-direction: column;
-  align-items: center;
 }
 
 #organizacao {
@@ -51,7 +50,8 @@ main {
   width: 100%;
   font-family: 'Playfair Display';
   margin-bottom: 16px;
-  font-size: 20px;
+  font-size: 27px;
+  font-size: 27px;
   font-weight: bold;
   color: #1C3554;
   margin: 30px;
@@ -137,13 +137,13 @@ main {
 
 
 #dica-para-hoje {
-  background-color: #EFE5D8;
-  border-radius: 16px;
-  padding: 22px;
-  margin-top: 30px;
-  margin-bottom: 30px;
+  background: linear-gradient(135deg, #ffffff, #ECD3B8);
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 50px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
-
 
 #dica-para-hoje h4 {
   color: #7B2C26;
@@ -156,8 +156,13 @@ main {
   gap: 8px;
 }
 
+#dica-de-hoje:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(107, 29, 36, 0.12);
+}
 
 #dica-para-hoje p {
-  color: #333A42;
   font-size: 16px;
+  color: #555555;
+  margin: 0;
 }
