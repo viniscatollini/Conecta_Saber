@@ -139,3 +139,68 @@ body {
   color: #555555;
   margin: 0;
 }
+
+@media (max-width: 600px) {
+  .inicio,
+  .card,
+  #dica-de-ouro,
+  .como-montar-seu-cronograma {
+    width: 92%;
+    box-sizing: border-box;
+  }
+
+  .como-montar-seu-cronograma {
+    margin: auto;
+    margin-bottom: 15px;
+    padding: 20px;
+  }
+
+  .como-montar-seu-cronograma h4 {
+    font-size: 21px;
+  }
+
+  .como-montar-seu-cronograma small {
+    display: inline-block;
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  .inicio {
+    padding: 16px;
+  }
+
+  .inicio h3 {
+    font-size: 30px;
+  }
+
+  .inicio p {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  .card {
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+
+  .card h4 {
+    font-size: 18px;
+  }
+
+  .card p {
+    font-size: 14px;
+  }
+
+  #dica-de-ouro {
+    padding: 18px;
+    margin-bottom: 28px;
+  }
+
+  #dica-de-ouro h4 {
+    font-size: 18px;
+  }
+
+  #dica-de-ouro p {
+    font-size: 14px;
+  }
+}
