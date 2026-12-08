@@ -1,3 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    color: #3E2A26;
+    font-family: 'DM Sans';
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display';
+    line-height: 1.25;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s ease;
+}
 
 #capa-noticia {
     display: flex;
@@ -19,7 +41,7 @@
 
 
 .texto-capa h1 {
-    color: #1D3557;
+    color: #6D1F2A;
     font-size: 45px;
     margin-bottom: 20px;
 }
@@ -48,12 +70,23 @@
 
 
 .botao-noticia {
-    display: inline-block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 180px;
     background-color: #6D1F2A;
     color: white;
-    padding: 15px;
+    padding: 13px 15px;
     border-radius: 30px;
-    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.botao-noticia:hover {
+    background-color: #8C2F39;
+    transform: translateY(-3px);
 }
 
 
@@ -78,7 +111,7 @@
 
 
 .conteudo-noticia h2 {
-    color: #1D3557;
+    color: #6D1F2A;
     font-size: 30px;
     margin-bottom: 25px;
 }
@@ -98,13 +131,19 @@
 
 
 .curiosidade {
-    background-color: #F4E7D8;
-    border: 6px solid #6D1F2A;
+    width: 90%;
+    min-width: 240px;
+    border: 2px solid #6D1F2A;
     padding: 25px;
-    margin-top: 30px;
-    margin-bottom: 30px;
+    background-color: rgb(255, 245, 245);
+    border-radius: 15px;
+    transition: 0.4s ease;
 }
 
+.curiosidade:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px #0000005e;
+}
 
 
 
@@ -120,12 +159,20 @@
 
 
 .texto-capa a {
-    display: inline-block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 180px;
     background-color: #6D1F2A;
     color: white;
-    padding: 15px;
+    padding: 13px 15px;
     border-radius: 30px;
-    text-decoration: none;
-    margin-top: 15px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
 }
 
+.texto-capa a:hover {
+    background-color: #8C2F39;
+    transform: translateY(-3px);
+}
