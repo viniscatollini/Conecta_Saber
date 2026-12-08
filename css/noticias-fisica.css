@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    color: #1D3557;
+    font-family: 'DM Sans';
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display';
+    line-height: 1.25;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+
+#capa-noticia {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #dfe1ff;
+    padding: 40px;
+    gap: 30px;
+}
+
+
+
+
+.texto-capa {
+    width: 45%;
+}
+
+
+
+
+.texto-capa h1 {
+    color: #1D3557;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+
+
+
+.texto-capa p {
+    font-size: 20px;
+    margin-bottom: 25px;
+
+
+}
+
+
+
+
+#capa-noticia img {
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+
+
+
+.botao-noticia {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 180px;
+    background-color: #1D3557;
+    color: white;
+    padding: 13px 15px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.botao-noticia:hover {
+    background-color: #5D4C91;
+    transform: translateY(-3px);
+}
+
+
+
+
+
+
+#artigo {
+    background-color: #FAF9F6;
+    padding: 50px;
+}
+
+
+
+
+.conteudo-noticia {
+    width: 80%;
+    margin: auto;
+}
+
+
+
+
+.conteudo-noticia h2 {
+    color: #1D3557;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+
+
+
+.conteudo-noticia p {
+    color: #29313b;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+
+
+
+
+
+.curiosidade {
+    width: 90%;
+    min-width: 240px;
+    border: 2px solid #1D3557;
+    padding: 25px;
+    background-color: rgb(251, 238, 255);
+    border-radius: 15px;
+    transition: 0.4s ease;
+}
+
+.curiosidade:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px #0000005e;
+}
+
+
+
+
+
+.curiosidade h3 {
+    color: #1D3557;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+
+
+
+
+
+.texto-capa a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 180px;
+    background-color: #1D3557;
+    color: white;
+    padding: 13px 15px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+}
+
+.texto-capa a:hover {
+    background-color: #5D4C91;
+    transform: translateY(-3px);
+}
+
+

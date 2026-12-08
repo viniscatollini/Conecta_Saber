@@ -147,6 +147,47 @@ img {
     box-shadow: 0 12px 25px #00000025;
 }
 
+
+.botao-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 130;
+    margin-top: 10px;
+    padding: 12px 10px;
+    border-radius: 30px;
+    background-color: #8f3d48;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+}
+
+.botao-card:hover {
+    background-color: white;
+    color: #6D1F2A;
+}
+
+.botao-card-fisica {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 130;
+    margin-top: 10px;
+    padding: 12px 10px;
+    border-radius: 30px;
+    background-color: #496183;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+}
+
+.botao-card-fisica:hover {
+    background-color: white;
+    color: #1D3557;
+}
+
 .historia {
     background-color: #6D1F2A;
 }
