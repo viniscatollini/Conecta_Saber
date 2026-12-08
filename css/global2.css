@@ -149,3 +149,94 @@ a {
     text-align: center;
     color: #E8D8C3;
 }
+
+
+/* responsividade */
+
+@media (max-width: 600px) {
+
+
+    .cabecalho {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 15px;
+        gap: 20px;
+    }
+
+
+    .logo {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .logo h1 {
+        font-size: 22px;
+    }
+
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .menu a {
+        font-size: 13px;
+        text-align: center;
+    }
+
+
+    .rodape {
+        padding: 40px 20px 25px;
+    }
+
+    .rodape-conteudo {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        margin-bottom: 35px;
+    }
+
+
+    .rodape-sobre {
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .rodape-sobre h2 {
+        font-size: 25px;
+    }
+
+    .rodape-sobre p {
+        font-size: 14px;
+    }
+
+
+    .rodape-links {
+        align-items: center;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .rodape-links h3 {
+        font-size: 16px;
+    }
+
+    .rodape-links a {
+        font-size: 14px;
+    }
+
+
+    .rodape-desc {
+        font-size: 12px;
+        text-align: center;
+    }
+
+}

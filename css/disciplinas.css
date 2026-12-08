@@ -159,3 +159,92 @@
     background: #91d49a;
     transform: translateX(5px);
 }
+
+
+/* responsividade */
+
+@media (max-width: 600px) {
+
+
+    .introducao {
+        padding: 45px 20px 25px;
+    }
+
+    .subtitulo {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .introducao h1 {
+        font-size: 28px;
+    }
+
+    .introducao p {
+        font-size: 14px;
+    }
+
+
+
+    .disciplinas {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 15px 45px;
+    }
+
+
+
+    .card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+
+
+    .imagem {
+        height: 160px;
+        gap: 10px;
+    }
+
+    .imagem span {
+        font-size: 55px;
+    }
+
+    .imagem small {
+        font-size: 10px;
+        letter-spacing: 1px;
+        text-align: center;
+    }
+
+
+
+    .conteudo {
+        padding: 22px 18px;
+    }
+
+    .numero {
+        font-size: 10px;
+    }
+
+    .conteudo h2 {
+        font-size: 24px;
+        margin: 10px 0;
+    }
+
+    .conteudo p {
+        font-size: 13px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+    }
+
+
+
+    .botao {
+        width: 100%;
+        max-width: 250px;
+        padding: 12px 15px;
+        font-size: 12px;
+        text-align: center;
+    }
+
+}

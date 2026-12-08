@@ -212,3 +212,89 @@
     background-color: #1D3557;
     color: white;
 }
+
+
+/* responsividade  */
+
+@media (max-width: 600px) {
+
+
+    .abertura-noticias {
+        padding: 45px 20px;
+    }
+
+    .abertura-noticias h2 {
+        font-size: 30px;
+    }
+
+    .abertura-noticias p {
+        font-size: 14px;
+        margin: 15px 0;
+    }
+
+
+    .atalhos-noticias {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .atalhos-noticias a {
+        width: 130px;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+
+    .lista-noticias,
+    .lista-noticias-fisica {
+        padding: 50px 20px;
+    }
+
+    .titulo-noticias {
+        margin-bottom: 30px;
+    }
+
+    .titulo-noticias h2 {
+        font-size: 28px;
+    }
+
+    .titulo-noticias p {
+        font-size: 14px;
+    }
+
+
+    .grade-noticias {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .noticia-card {
+        width: 100%;
+        min-width: 0;
+        padding: 20px;
+        margin-bottom: 0;
+    }
+
+    .noticia-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .noticia-card h3 {
+        font-size: 20px;
+        margin: 15px 0;
+    }
+
+    .noticia-card p {
+        font-size: 14px;
+    }
+
+    .noticia-card a {
+        font-size: 13px;
+    }
+
+}

@@ -389,3 +389,260 @@ img {
     border-radius: 20px;
     object-fit: cover;
 }
+
+
+
+/* RESPONSIVIDADE PARA TELAS MENORES */
+
+@media (max-width: 900px) {
+
+    .banner {
+        flex-direction: column;
+        padding: 50px 30px;
+        gap: 30px;
+    }
+
+    .banner-texto {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .banner-imagem {
+        width: 100%;
+    }
+
+    .banner h2 {
+        font-size: 38px;
+    }
+
+
+    /* DISCIPLINAS */
+
+    #disciplinas {
+        padding: 55px 30px;
+    }
+
+    .disciplinas-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card-disciplina {
+        width: 100%;
+    }
+
+
+    /* SOBRE */
+
+    .sobre-portal {
+        flex-direction: column;
+        padding: 55px 30px;
+        gap: 30px;
+    }
+
+    .sobre-imagem {
+        width: 100%;
+    }
+
+    .sobre-texto {
+        width: 100%;
+    }
+
+    .sobre-imagem img {
+        height: 350px;
+    }
+
+
+    /* DESTAQUES */
+
+    .destaques {
+        padding: 55px 30px;
+    }
+
+    .destaques-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card-destaque {
+        width: 45%;
+    }
+
+
+    /* VÍDEOS */
+
+    #videos {
+        padding: 55px 30px;
+    }
+
+    .videos-cards {
+        gap: 30px;
+    }
+
+    .card-video {
+        width: 45%;
+        height: auto;
+    }
+
+    .card-video video {
+        width: 100%;
+        height: auto;
+    }
+
+    .card-video p {
+        width: 100%;
+    }
+
+
+    /* CARREIRAS */
+
+    .carreiras {
+        flex-direction: column;
+        padding: 55px 30px;
+        gap: 30px;
+    }
+
+    .carreiras-texto {
+        width: 100%;
+    }
+
+    .carreiras-imagem {
+        width: 100%;
+    }
+
+}
+
+
+/* responsividade */
+
+@media (max-width: 600px) {
+
+
+    .banner {
+        padding: 40px 20px;
+        gap: 25px;
+    }
+
+    .banner h2 {
+        font-size: 32px;
+    }
+
+    .banner-texto p {
+        font-size: 15px;
+    }
+
+    .banner-imagem img {
+        width: 100%;
+    }
+
+
+
+    .titulo-secao h2 {
+        font-size: 28px;
+    }
+
+    .titulo-secao p {
+        font-size: 14px;
+    }
+
+
+
+    #disciplinas {
+        padding: 50px 20px;
+    }
+
+    .disciplinas-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card-disciplina {
+        width: 100%;
+        min-height: 250px;
+        padding: 25px;
+    }
+
+    .botao-card {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .botao-card-fisica {
+        width: 100%;
+        max-width: 250px;
+    }
+
+
+
+    .sobre-portal {
+        padding: 50px 20px;
+        gap: 25px;
+    }
+
+    .sobre-imagem img {
+        height: 260px;
+    }
+
+    .sobre-texto h2 {
+        font-size: 28px;
+    }
+
+
+
+    .destaques {
+        padding: 50px 20px;
+    }
+
+    .destaques-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card-destaque {
+        width: 100%;
+    }
+
+
+
+    #videos {
+        padding: 50px 20px;
+    }
+
+    .videos-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .card-video {
+        width: 100%;
+        height: auto;
+    }
+
+    .card-video video {
+        width: 100%;
+        height: auto;
+    }
+
+    .card-video p {
+        width: 100%;
+    }
+
+
+
+    .carreiras {
+        padding: 50px 20px;
+        gap: 25px;
+    }
+
+    .carreiras-texto h2 {
+        font-size: 28px;
+    }
+
+    .carreiras-imagem img {
+        width: 100%;
+    }
+
+}
