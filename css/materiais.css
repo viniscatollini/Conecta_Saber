@@ -3,19 +3,11 @@ body {
   color: #333333;
 }
 
-.inicio,
-.card {
-  width: 75%;
-  margin: auto;
-}
-
 .inicio {
   padding: 25px;
 }
 
 .inicio a.active {
-  display: block;
-  width: 160px;
   background-color: #6D1F2A;
   color: white;
   padding: 13px;
@@ -36,7 +28,7 @@ body {
   font-family: 'Playfair Display';
   font-size: 45px;
   color: #1D3557;
-  margin-top: 20px;
+  margin-top: 25px;
   margin-bottom: 10px;
   font-weight: 700;
 }
@@ -81,7 +73,7 @@ body {
   background-color: #ffffff;
   border-radius: 12px;
   padding: 25px;
-  margin-bottom: 20px;
+  margin: 25px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
