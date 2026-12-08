@@ -176,3 +176,20 @@ a {
     background-color: #8C2F39;
     transform: translateY(-3px);
 }
+
+@media (max-width: 600px) {
+  .menu {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+
+  .card {
+    width: 100%;
+  }
+
+
+  h1 {
+    font-size: 24px;
+  }
+}
