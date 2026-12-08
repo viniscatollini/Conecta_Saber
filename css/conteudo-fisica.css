@@ -21,7 +21,6 @@ a {
     transition: 0.3s ease;
 }
 
-
 .fisica-banner {
     display: flex;
     align-items: center;
@@ -54,7 +53,6 @@ a {
     margin-bottom: 20px;
 }
 
-
 .fisica-banner-destaque {
     width: 55%;
     display: flex;
@@ -86,7 +84,6 @@ a {
     background-color: #5D4C91;
     transform: translateY(-3px);
 }
-
 
 .fisica-introducao {
     display: flex;
@@ -133,8 +130,6 @@ a {
     font-size: 16px;
 }
 
-
-
 .fisica-titulo-cards {
     text-align: center;
     margin-bottom: 40px;
@@ -157,8 +152,6 @@ a {
     font-size: 15px;
     color: white;
 }
-
-
 
 .fisica-conteudos {
     background-image: linear-gradient(#c4e9ff4b, #f7fcff3b), url('../assets/img/fisica-fundo.png');
@@ -214,7 +207,6 @@ a {
     background-color: #1D3557;
     color: white;
 }
-
 
 .fisica-linha-tempo {
     padding: 70px 50px;
@@ -275,8 +267,6 @@ a {
     font-size: 14px;
 }
 
-
-
 .fisica-curiosidades {
     background-image: linear-gradient(#DCEBF599, #DCEBF599), url('../assets/img/fisica-curiosidades-img.png');
     background-size: cover;
@@ -315,8 +305,6 @@ a {
 .fisica-curiosidade p {
     font-size: 15px;
 }
-
-
 
 .fisica-revisao {
     display: flex;
@@ -362,7 +350,6 @@ a {
     transform: translateY(-3px);
 }
 
-
 .revisao-desafio {
     width: 45%;
     min-width: 280px;
@@ -407,7 +394,6 @@ a {
     border-radius: 12px;
 }
 
-
 .revisao-resposta h3 {
     font-size: 17px;
     margin-bottom: 10px;
@@ -423,4 +409,68 @@ a {
 
 .revisao-resposta p:hover {
     color: white;
+}
+
+@media (max-width: 600px) {
+    .fisica-banner,
+    .fisica-introducao,
+    .fisica-conteudos,
+    .fisica-linha-tempo,
+    .fisica-curiosidades,
+    .fisica-revisao {
+        padding: 40px 20px;
+        gap: 28px;
+    }
+
+    .fisica-banner,
+    .fisica-introducao,
+    .fisica-revisao {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .fisica-banner-texto,
+    .fisica-banner-destaque,
+    .fisica-introducao-texto,
+    .fisica-introducao-imagem,
+    .revisao-texto,
+    .revisao-desafio {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .fisica-banner-texto h2 {
+        font-size: 30px;
+    }
+
+    .fisica-banner-destaque img {
+        width: 100%;
+    }
+
+    .fisica-introducao h2,
+    .fisica-titulo-cards h2,
+    .fisica-titulo h2,
+    .revisao-texto h2 {
+        font-size: 28px;
+    }
+
+    .fisica-introducao-imagem img {
+        height: 300px;
+    }
+
+    .fisica-card,
+    .fisica-curiosidade {
+        width: 100%;
+        min-width: 0;
+        padding: 22px;
+    }
+
+    .fisica-data {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .revisao-desafio {
+        padding: 22px;
+    }
 }

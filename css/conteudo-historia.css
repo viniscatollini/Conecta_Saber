@@ -30,7 +30,6 @@ a {
     background: #F5EBDD;
 }
 
-
 .historia-banner-texto {
     width: 55%;
     min-width: 250px;
@@ -54,7 +53,6 @@ a {
     font-size: 16px;
     margin-bottom: 20px;
 }
-
 
 .historia-banner-destaque {
     width: 45%;
@@ -87,7 +85,6 @@ a {
     background-color: #8C2F39;
     transform: translateY(-3px);
 }
-
 
 .historia-introducao {
     display: flex;
@@ -135,8 +132,6 @@ a {
     font-size: 16px;
 }
 
-
-
 .historia-titulo {
     text-align: center;
     margin-bottom: 40px;
@@ -159,8 +154,6 @@ a {
     font-size: 15px;
     color: #71615C;
 }
-
-
 
 .historia-conteudos {
     background-image: linear-gradient(#F5EBDD99, #F5EBDD99), url('../assets/img/historia-fundo.png');
@@ -217,7 +210,6 @@ a {
     color: white;
 }
 
-
 .historia-linha-tempo {
     padding: 70px 50px;
     background-color: white;
@@ -253,8 +245,6 @@ a {
 .historia-data p {
     font-size: 14px;
 }
-
-
 
 .historia-curiosidades {
     background-image: linear-gradient(#F5EBDD99, #F5EBDD99), url('../assets/img/historia-curiosidades-img.png');
@@ -295,8 +285,6 @@ a {
     font-size: 15px;
 }
 
-
-
 .historia-revisao {
     display: flex;
     justify-content: space-between;
@@ -327,7 +315,6 @@ a {
 .historia-botao {
     margin: 25px 0;
 }
-
 
 .revisao-desafio {
     width: 45%;
@@ -373,7 +360,6 @@ a {
     border-radius: 12px;
 }
 
-
 .revisao-resposta h3 {
     font-size: 17px;
     margin-bottom: 10px;
@@ -389,4 +375,67 @@ a {
 
 .revisao-resposta p:hover {
     color: white;
+}
+
+@media (max-width: 600px) {
+    .historia-banner,
+    .historia-introducao,
+    .historia-conteudos,
+    .historia-linha-tempo,
+    .historia-curiosidades,
+    .historia-revisao {
+        padding: 40px 20px;
+        gap: 28px;
+    }
+
+    .historia-banner,
+    .historia-introducao,
+    .historia-revisao {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .historia-banner-texto,
+    .historia-banner-destaque,
+    .historia-introducao-texto,
+    .historia-introducao-imagem,
+    .revisao-texto,
+    .revisao-desafio {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .historia-banner-texto h2 {
+        font-size: 30px;
+    }
+
+    .historia-banner-destaque img {
+        width: 100%;
+    }
+
+    .historia-introducao h2,
+    .historia-titulo h2,
+    .revisao-texto h2 {
+        font-size: 28px;
+    }
+
+    .historia-introducao-imagem img {
+        height: 300px;
+    }
+
+    .historia-card,
+    .historia-curiosidade {
+        width: 100%;
+        min-width: 0;
+        padding: 22px;
+    }
+
+    .historia-data {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .revisao-desafio {
+        padding: 22px;
+    }
 }

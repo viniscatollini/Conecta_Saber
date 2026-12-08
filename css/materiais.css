@@ -108,3 +108,57 @@ body {
   background: linear-gradient(135deg, #ffffff, #ECD3B8);
   margin-bottom: 50px;
 }
+
+@media (max-width: 600px) {
+  .inicio {
+    padding: 16px;
+  }
+
+  .inicio h3 {
+    font-size: 30px;
+    margin-top: 18px;
+  }
+
+  .inicio p {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  .curadoria-gratuita {
+    padding: 20px;
+    margin-bottom: 14px;
+    box-sizing: border-box;
+  }
+
+  .curadoria-gratuita h4 {
+    font-size: 21px;
+  }
+
+  .curadoria-gratuita p {
+    font-size: 15px;
+  }
+
+  .curadoria-gratuita small {
+    display: inline-block;
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  .card {
+    margin: 14px;
+    padding: 18px;
+    box-sizing: border-box;
+  }
+
+  .card h4 {
+    font-size: 18px;
+  }
+
+  .card p {
+    font-size: 14px;
+  }
+
+  #dica-de-estudo {
+    margin-bottom: 28px;
+  }
+}

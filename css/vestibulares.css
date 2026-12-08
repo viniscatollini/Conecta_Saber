@@ -112,3 +112,53 @@ body {
   border-radius: 20px;
   margin-right: 8px;
 }
+
+@media (max-width: 600px) {
+  .inicio,
+  .card,
+  .checklist {
+    width: 92%;
+    box-sizing: border-box;
+  }
+
+  .inicio {
+    padding: 16px;
+  }
+
+  .inicio h3 {
+    font-size: 30px;
+  }
+
+  .inicio p {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  .card {
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+
+  .card h4 {
+    font-size: 18px;
+  }
+
+  .card p {
+    font-size: 14px;
+  }
+
+  .checklist {
+    padding: 20px;
+    margin-bottom: 28px;
+  }
+
+  .checklist h4 {
+    font-size: 21px;
+  }
+
+  .checklist small {
+    display: inline-block;
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+}

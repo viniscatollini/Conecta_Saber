@@ -116,3 +116,58 @@ body {
   background: linear-gradient(135deg, #ffffff,#ECD3B8);
   margin-bottom: 50px;
 }
+
+@media (max-width: 600px) {
+  .inicio,
+  .card,
+  .estudo-ativo-vs-passivo {
+    width: 92%;
+    box-sizing: border-box;
+  }
+
+  .estudo-ativo-vs-passivo {
+    margin: auto;
+    margin-bottom: 15px;
+    padding: 20px;
+  }
+
+  .estudo-ativo-vs-passivo h4 {
+    font-size: 21px;
+  }
+
+  .estudo-ativo-vs-passivo small {
+    display: inline-block;
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  .inicio {
+    padding: 16px;
+  }
+
+  .inicio h3 {
+    font-size: 30px;
+  }
+
+  .inicio p {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  .card {
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+
+  .card h4 {
+    font-size: 18px;
+  }
+
+  .card p {
+    font-size: 14px;
+  }
+
+  #revisao-espacada {
+    margin-bottom: 28px;
+  }
+}
