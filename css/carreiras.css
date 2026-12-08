@@ -340,6 +340,10 @@ background-color: #F4E7D8;
     color: #3E2A26;
     font-size: 15px;
 }
+#cartoes-vagas article:hover {
+    transform: translateY(-8px);
+}
+
 .botao-vaga {
     display: block;
     background-color: #6D1F2A;
@@ -428,6 +432,7 @@ background-color: #F4E7D8;
     text-decoration: none;
     font-weight: bold;
     font-size: 16px;
+
 }
 #vagas {
     background-color: #FAF9F6;
@@ -485,6 +490,7 @@ background-color: #F4E7D8;
     border-radius: 30px;
     margin-top: 15px;
     font-weight: bold;
+
 }
 .banner {
     background-color: #1D3557;
@@ -516,4 +522,20 @@ background-color: #F4E7D8;
     border: 1px solid #DDC9B4;
     border-radius: 30px;
     background-color: #FAF9F6;
+}
+@media (max-width: 600px) {
+  .menu {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+
+  .card {
+    width: 100%;
+  }
+
+
+  h1 {
+    font-size: 24px;
+  }
 }
